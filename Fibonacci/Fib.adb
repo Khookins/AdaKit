@@ -6,6 +6,10 @@ package body Fib is
       Last_Sum : Natural := 0;
       Curr_Sum : Positive := 1;
    begin
+      if Fib_Number = 0 then
+         return 0;
+      end if;
+
       for I in 2 .. Fib_Number loop
          declare
             Temp_Sum : constant Positive := Curr_Sum;

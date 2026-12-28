@@ -1,5 +1,7 @@
 package InputTranslator is
 
-   function TranslateInteger (Prompt : String) return Integer;
+   generic
+      type Number is range <>;
+   function TranslateNumber (Prompt : String) return Number;
 
 end InputTranslator;

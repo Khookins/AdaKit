@@ -40,7 +40,7 @@ package ada_main is
    pragma Export (C, main, "main");
 
    type Version_32 is mod 2 ** 32;
-   u00001 : constant Version_32 := 16#fa878103#;
+   u00001 : constant Version_32 := 16#a190ff0e#;
    pragma Export (C, u00001, "mainB");
    u00002 : constant Version_32 := 16#b2cfab41#;
    pragma Export (C, u00002, "system__standard_libraryB");
@@ -308,13 +308,13 @@ package ada_main is
    pragma Export (C, u00133, "system__os_locksS");
    u00134 : constant Version_32 := 16#e3305969#;
    pragma Export (C, u00134, "system__file_control_blockS");
-   u00135 : constant Version_32 := 16#5bfbe11d#;
+   u00135 : constant Version_32 := 16#ad0ca862#;
    pragma Export (C, u00135, "fibB");
    u00136 : constant Version_32 := 16#14950c40#;
    pragma Export (C, u00136, "fibS");
-   u00137 : constant Version_32 := 16#b379c479#;
+   u00137 : constant Version_32 := 16#da95f73a#;
    pragma Export (C, u00137, "inputtranslatorB");
-   u00138 : constant Version_32 := 16#fd7a70e5#;
+   u00138 : constant Version_32 := 16#71d29b00#;
    pragma Export (C, u00138, "inputtranslatorS");
    u00139 : constant Version_32 := 16#508cd76b#;
    pragma Export (C, u00139, "system__val_intS");

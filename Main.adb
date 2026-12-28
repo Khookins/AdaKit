@@ -3,8 +3,8 @@ with InputTranslator;
 with Fib;
 
 procedure Main is
-   value  : constant Natural :=
-     InputTranslator.TranslateInteger ("Put in a number:");
+   function TranslateNatural is new InputTranslator.TranslateNumber (Natural);
+   value  : constant Natural := TranslateNatural ("Put in a number:");
    result : Natural;
 begin
    result := Fib.Fib_Sequence (value);
