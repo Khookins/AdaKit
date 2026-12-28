@@ -32,6 +32,7 @@ package body ada_main is
    E127 : Short_Integer; pragma Import (Ada, E127, "system__file_io_E");
    E117 : Short_Integer; pragma Import (Ada, E117, "ada__text_io_E");
    E136 : Short_Integer; pragma Import (Ada, E136, "fib_E");
+   E138 : Short_Integer; pragma Import (Ada, E138, "inputtranslator_E");
 
    Sec_Default_Sized_Stacks : array (1 .. 1) of aliased System.Secondary_Stack.SS_Stack (System.Parameters.Runtime_Default_Sec_Stack_Size);
 
@@ -210,6 +211,7 @@ package body ada_main is
       Ada.Text_Io'Elab_Body;
       E117 := E117 + 1;
       E136 := E136 + 1;
+      E138 := E138 + 1;
    end adainit;
 
    procedure Ada_Main_Program;
@@ -248,6 +250,7 @@ package body ada_main is
 
 --  BEGIN Object file/option list
    --   C:\Users\kaiho\Code\Ada Stuff\Build\Fib.o
+   --   C:\Users\kaiho\Code\Ada Stuff\Build\InputTranslator.o
    --   C:\Users\kaiho\Code\Ada Stuff\Build\Main.o
    --   -L.\
    --   -LC:\Users\kaiho\Code\Ada Stuff\Build\

@@ -1,10 +1,12 @@
 with Ada.Text_IO;
-with fib;
+with InputTranslator;
+with Fib;
 
 procedure Main is
-   value  : Natural := 21;
+   value  : constant Natural :=
+     InputTranslator.TranslateInteger ("Put in a number:");
    result : Natural;
 begin
-   result := fib.Fib_Sequence (value);
+   result := Fib.Fib_Sequence (value);
    Ada.Text_IO.Put_Line (result'Image);
 end Main;

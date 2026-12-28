@@ -1,3 +1,5 @@
+with Ada.Text_IO;
+
 package body Fib is
 
    function Fib_Sequence (Fib_Number : Natural) return Natural is
@@ -8,8 +10,15 @@ package body Fib is
          declare
             Temp_Sum : constant Positive := Curr_Sum;
          begin
-            Curr_Sum := Last_Sum + Curr_Sum;
-            Last_Sum := Temp_Sum;
+            begin
+               Curr_Sum := Last_Sum + Curr_Sum;
+               Last_Sum := Temp_Sum;
+            exception
+               when Constraint_Error =>
+                  Ada.Text_IO.Put_Line
+                    ("Fibonacci Number went past integer bounds");
+                  return 0;
+            end;
          end;
       end loop;
 
