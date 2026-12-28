@@ -1,7 +1,7 @@
 pragma Warnings (Off);
 pragma Ada_95;
-pragma Source_File_Name (ada_main, Spec_File_Name => "b__main.ads");
-pragma Source_File_Name (ada_main, Body_File_Name => "b__main.adb");
+pragma Source_File_Name (ada_main, Spec_File_Name => "b__Main.ads");
+pragma Source_File_Name (ada_main, Body_File_Name => "b__Main.adb");
 pragma Suppress (Overflow_Check);
 with Ada.Exceptions;
 
@@ -247,10 +247,10 @@ package body ada_main is
    end;
 
 --  BEGIN Object file/option list
-   --   C:\Users\kaiho\Code\Ada Stuff\build\fib.o
-   --   C:\Users\kaiho\Code\Ada Stuff\build\main.o
+   --   C:\Users\kaiho\Code\Ada Stuff\Build\Fib.o
+   --   C:\Users\kaiho\Code\Ada Stuff\Build\Main.o
    --   -L.\
-   --   -LC:\Users\kaiho\Code\Ada Stuff\build\
+   --   -LC:\Users\kaiho\Code\Ada Stuff\Build\
    --   -LC:\users\kaiho\.alire\lib\gcc\x86_64-w64-mingw32\16.1.0\adalib\
    --   -LC:/users/kaiho/.alire/lib/gcc/x86_64-w64-mingw32/16.1.0/adalib/
    --   -static

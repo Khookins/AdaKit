@@ -1,4 +1,4 @@
-package body fib is
+package body Fib is
 
    function Fib_Sequence (Fib_Number : Natural) return Natural is
       Last_Sum : Natural := 0;
@@ -16,4 +16,4 @@ package body fib is
       return Curr_Sum;
    end Fib_Sequence;
 
-end fib;
+end Fib;

@@ -1,5 +1,5 @@
-package fib is
+package Fib is
 
    function Fib_Sequence (Fib_Number : Natural) return Natural;
 
-end fib;
+end Fib;
