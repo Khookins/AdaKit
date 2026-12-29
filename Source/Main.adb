@@ -1,7 +1,7 @@
 with Ada.Text_IO;
 with Prime_Checker;
 with Input_Translator;
-with Fib;
+with Fibonacci_Sequence;
 
 procedure Main is
 
@@ -21,7 +21,7 @@ procedure Main is
       function Translate_Natural is new
         Input_Translator.Translate_Number (Natural);
       Value  : constant Natural := Translate_Natural ("Put in a number:");
-      Result : constant Natural := Fib.Fib_Sequence (Value);
+      Result : constant Natural := Fibonacci_Sequence (Value);
    begin
       Ada.Text_IO.Put_Line (Result'Image);
    end Fib_Stuff;
