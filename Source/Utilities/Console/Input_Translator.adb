@@ -1,8 +1,8 @@
 with Ada.Text_IO;
 
-package body InputTranslator is
+package body Input_Translator is
 
-   function TranslateNumber (Prompt : String) return Number is
+   function Translate_Number (Prompt : String) return Number is
    begin
       Ada.Text_IO.Put_Line (Prompt);
       declare
@@ -16,6 +16,6 @@ package body InputTranslator is
                raise;
          end;
       end;
-   end TranslateNumber;
+   end Translate_Number;
 
-end InputTranslator;
+end Input_Translator;

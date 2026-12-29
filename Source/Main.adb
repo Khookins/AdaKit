@@ -1,12 +1,13 @@
 with Ada.Text_IO;
-with InputTranslator;
+with Input_Translator;
 with Fib;
 
 procedure Main is
-   function TranslateNatural is new InputTranslator.TranslateNumber (Natural);
-   value  : constant Natural := TranslateNatural ("Put in a number:");
-   result : Natural;
+   function Translate_Natural is new
+     Input_Translator.Translate_Number (Natural);
+   Value  : constant Natural := Translate_Natural ("Put in a number:");
+   Result : Natural;
 begin
-   result := Fib.Fib_Sequence (value);
-   Ada.Text_IO.Put_Line (result'Image);
+   Result := Fib.Fib_Sequence (Value);
+   Ada.Text_IO.Put_Line (Result'Image);
 end Main;
