@@ -1,6 +1,5 @@
 # My Ada Learning Experience
 ## Exposition
-Hello AdaKittens! (Yes, I'm calling you that now)
 
 This project contains the code I'm making while learning the programming language Ada. For some extra info, the reason I chose this language is because its quite unique. A very important language, yet also equally niche. Without it, we would be at a major loss, but you don't go about your everyday life thinking about it, infact essentially the opposite.
 
