@@ -22,6 +22,7 @@ package body ada_main is
    E045 : Short_Integer; pragma Import (Ada, E045, "system__dwarf_lines_E");
    E099 : Short_Integer; pragma Import (Ada, E099, "system__soft_links__initialize_E");
    E031 : Short_Integer; pragma Import (Ada, E031, "system__traceback__symbolic_E");
+   E141 : Short_Integer; pragma Import (Ada, E141, "ada__numerics_E");
    E103 : Short_Integer; pragma Import (Ada, E103, "ada__strings__utf_encoding_E");
    E111 : Short_Integer; pragma Import (Ada, E111, "ada__tags_E");
    E006 : Short_Integer; pragma Import (Ada, E006, "ada__strings__text_buffers_E");
@@ -32,7 +33,8 @@ package body ada_main is
    E127 : Short_Integer; pragma Import (Ada, E127, "system__file_io_E");
    E117 : Short_Integer; pragma Import (Ada, E117, "ada__text_io_E");
    E136 : Short_Integer; pragma Import (Ada, E136, "fib_E");
-   E138 : Short_Integer; pragma Import (Ada, E138, "inputtranslator_E");
+   E138 : Short_Integer; pragma Import (Ada, E138, "input_translator_E");
+   E140 : Short_Integer; pragma Import (Ada, E140, "prime_checker_E");
 
    Sec_Default_Sized_Stacks : array (1 .. 1) of aliased System.Secondary_Stack.SS_Stack (System.Parameters.Runtime_Default_Sec_Stack_Size);
 
@@ -190,6 +192,8 @@ package body ada_main is
       System.Traceback.Symbolic'Elab_Body;
       E031 := E031 + 1;
       E016 := E016 + 1;
+      Ada.Numerics'Elab_Spec;
+      E141 := E141 + 1;
       Ada.Strings.Utf_Encoding'Elab_Spec;
       E103 := E103 + 1;
       Ada.Tags'Elab_Spec;
@@ -212,6 +216,7 @@ package body ada_main is
       E117 := E117 + 1;
       E136 := E136 + 1;
       E138 := E138 + 1;
+      E140 := E140 + 1;
    end adainit;
 
    procedure Ada_Main_Program;
@@ -250,7 +255,8 @@ package body ada_main is
 
 --  BEGIN Object file/option list
    --   C:\Users\kaiho\Code\Ada Stuff\Build\Fib.o
-   --   C:\Users\kaiho\Code\Ada Stuff\Build\InputTranslator.o
+   --   C:\Users\kaiho\Code\Ada Stuff\Build\Input_Translator.o
+   --   C:\Users\kaiho\Code\Ada Stuff\Build\Prime_Checker.o
    --   C:\Users\kaiho\Code\Ada Stuff\Build\Main.o
    --   -L.\
    --   -LC:\Users\kaiho\Code\Ada Stuff\Build\
@@ -258,6 +264,7 @@ package body ada_main is
    --   -LC:/users/kaiho/.alire/lib/gcc/x86_64-w64-mingw32/16.1.0/adalib/
    --   -static
    --   -lgnat
+   --   -lm
    --   -Wl,--stack=0x2000000
 --  END Object file/option list   
 

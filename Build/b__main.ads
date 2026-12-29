@@ -40,7 +40,7 @@ package ada_main is
    pragma Export (C, main, "main");
 
    type Version_32 is mod 2 ** 32;
-   u00001 : constant Version_32 := 16#a190ff0e#;
+   u00001 : constant Version_32 := 16#377ea595#;
    pragma Export (C, u00001, "mainB");
    u00002 : constant Version_32 := 16#b2cfab41#;
    pragma Export (C, u00002, "system__standard_libraryB");
@@ -312,18 +312,42 @@ package ada_main is
    pragma Export (C, u00135, "fibB");
    u00136 : constant Version_32 := 16#14950c40#;
    pragma Export (C, u00136, "fibS");
-   u00137 : constant Version_32 := 16#da95f73a#;
-   pragma Export (C, u00137, "inputtranslatorB");
-   u00138 : constant Version_32 := 16#71d29b00#;
-   pragma Export (C, u00138, "inputtranslatorS");
-   u00139 : constant Version_32 := 16#508cd76b#;
-   pragma Export (C, u00139, "system__val_intS");
-   u00140 : constant Version_32 := 16#bc072aa2#;
-   pragma Export (C, u00140, "system__val_unsS");
-   u00141 : constant Version_32 := 16#a56a70fa#;
-   pragma Export (C, u00141, "system__memoryB");
-   u00142 : constant Version_32 := 16#911f72f4#;
-   pragma Export (C, u00142, "system__memoryS");
+   u00137 : constant Version_32 := 16#bb87296d#;
+   pragma Export (C, u00137, "input_translatorB");
+   u00138 : constant Version_32 := 16#1b18cda0#;
+   pragma Export (C, u00138, "input_translatorS");
+   u00139 : constant Version_32 := 16#cd645827#;
+   pragma Export (C, u00139, "prime_checkerB");
+   u00140 : constant Version_32 := 16#4d39739f#;
+   pragma Export (C, u00140, "prime_checkerS");
+   u00141 : constant Version_32 := 16#f2c63a02#;
+   pragma Export (C, u00141, "ada__numericsS");
+   u00142 : constant Version_32 := 16#03e83d1c#;
+   pragma Export (C, u00142, "ada__numerics__elementary_functionsB");
+   u00143 : constant Version_32 := 16#b51e9213#;
+   pragma Export (C, u00143, "ada__numerics__elementary_functionsS");
+   u00144 : constant Version_32 := 16#edf015bc#;
+   pragma Export (C, u00144, "ada__numerics__aux_floatS");
+   u00145 : constant Version_32 := 16#effcb9fc#;
+   pragma Export (C, u00145, "ada__numerics__aux_linker_optionsS");
+   u00146 : constant Version_32 := 16#8272e858#;
+   pragma Export (C, u00146, "ada__numerics__aux_long_floatS");
+   u00147 : constant Version_32 := 16#8333dc5f#;
+   pragma Export (C, u00147, "ada__numerics__aux_long_long_floatS");
+   u00148 : constant Version_32 := 16#33fcdf18#;
+   pragma Export (C, u00148, "ada__numerics__aux_short_floatS");
+   u00149 : constant Version_32 := 16#2c9bc117#;
+   pragma Export (C, u00149, "system__exn_fltS");
+   u00150 : constant Version_32 := 16#4ab93182#;
+   pragma Export (C, u00150, "system__fat_fltS");
+   u00151 : constant Version_32 := 16#508cd76b#;
+   pragma Export (C, u00151, "system__val_intS");
+   u00152 : constant Version_32 := 16#bc072aa2#;
+   pragma Export (C, u00152, "system__val_unsS");
+   u00153 : constant Version_32 := 16#a56a70fa#;
+   pragma Export (C, u00153, "system__memoryB");
+   u00154 : constant Version_32 := 16#911f72f4#;
+   pragma Export (C, u00154, "system__memoryS");
 
    --  BEGIN ELABORATION ORDER
    --  ada%s
@@ -362,6 +386,7 @@ package ada_main is
    --  system.wch_jis%b
    --  system.wch_cnv%s
    --  system.wch_cnv%b
+   --  system.exn_flt%s
    --  system.img_int%s
    --  system.img_uns%s
    --  system.traceback%s
@@ -432,6 +457,12 @@ package ada_main is
    --  system.traceback.symbolic%s
    --  system.traceback.symbolic%b
    --  ada.exceptions%b
+   --  ada.numerics%s
+   --  ada.numerics.aux_linker_options%s
+   --  ada.numerics.aux_float%s
+   --  ada.numerics.aux_long_float%s
+   --  ada.numerics.aux_long_long_float%s
+   --  ada.numerics.aux_short_float%s
    --  ada.strings.utf_encoding%s
    --  ada.strings.utf_encoding%b
    --  ada.strings.utf_encoding.strings%s
@@ -446,6 +477,9 @@ package ada_main is
    --  ada.strings.text_buffers%b
    --  ada.strings.text_buffers.utils%s
    --  ada.strings.text_buffers.utils%b
+   --  system.fat_flt%s
+   --  ada.numerics.elementary_functions%s
+   --  ada.numerics.elementary_functions%b
    --  system.os_locks%s
    --  system.finalization_primitives%s
    --  system.finalization_primitives%b
@@ -465,8 +499,10 @@ package ada_main is
    --  ada.text_io%b
    --  fib%s
    --  fib%b
-   --  inputtranslator%s
-   --  inputtranslator%b
+   --  input_translator%s
+   --  input_translator%b
+   --  prime_checker%s
+   --  prime_checker%b
    --  main%b
    --  END ELABORATION ORDER
 
