@@ -1,4 +1,5 @@
 with Ada.Strings.Fixed;
+with Ada.Exceptions;
 with GNAT.OS_Lib;
 with Command_Runner;
 
@@ -19,10 +20,10 @@ package body Web_Client is
          new String'("--url"),
          new String'(URL));
    begin
-      return Command_Runner.Run ("curl", Arguments);
+      return Command_Runner.Run ("curl.exe", Arguments);
    exception
-      when Command_Runner.Command_Failed =>
-         raise Invalid_URL;
+      when Error : Command_Runner.Command_Failed =>
+         raise Request_Failed with Ada.Exceptions.Exception_Message (Error);
    end Get_Page;
 
 end Web_Client;
