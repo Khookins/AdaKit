@@ -5,6 +5,8 @@ with Command_Runner;
 
 package body Web_Client is
 
+   User_Agent : constant String := "Ada Web Client";
+
    function Get_Page (URL : String; Max_Timeout : Positive := 30) return String
    is
       Converted_Timeout : constant String :=
@@ -17,6 +19,8 @@ package body Web_Client is
          new String'("--location"),
          new String'("--max-time"),
          new String'(Converted_Timeout),
+         new String'("--user-agent"),
+         new String'(User_Agent),
          new String'("--url"),
          new String'(URL));
    begin

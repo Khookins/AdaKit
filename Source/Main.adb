@@ -44,7 +44,7 @@ procedure Main is
    end Prime_Stuff;
 
    procedure Webpage_Stuff is
-      URL : constant String := "https://google.com";
+      URL : constant String := "https://www.bom.gov.au/";
    begin
       Ada.Text_IO.Put_Line (Web_Client.Get_Page (URL));
    end Webpage_Stuff;
