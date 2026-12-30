@@ -1,7 +1,6 @@
 with Ada.Text_IO;
-with GNAT.OS_Lib;
 with Input_Translator;
-with Command_Runner;
+with Web_Client;
 with Fibonacci_Sequence;
 with Check_Is_Prime;
 
@@ -19,7 +18,7 @@ procedure Main is
         & Line_Break
         & "2. Prime Checker"
         & Line_Break
-        & "3. Demo Command (Will check your git version)");
+        & "3. Demo Web Command (will print out the entire google.com page)");
 
    procedure Fib_Stuff is
       function Translate_Natural is new
@@ -44,11 +43,11 @@ procedure Main is
       end if;
    end Prime_Stuff;
 
-   procedure Command_Stuff is
-      Arguments : GNAT.OS_Lib.Argument_List := (1 => new String'("--version"));
+   procedure Webpage_Stuff is
+      URL : constant String := "https://google.com";
    begin
-      Ada.Text_IO.Put_Line (Command_Runner.Run ("git", Arguments));
-   end Command_Stuff;
+      Ada.Text_IO.Put_Line (Web_Client.Get_Page (URL));
+   end Webpage_Stuff;
 
 begin
    if User_Choice = 1 then
@@ -56,6 +55,6 @@ begin
    elsif User_Choice = 2 then
       Prime_Stuff;
    else
-      Command_Stuff;
+      Webpage_Stuff;
    end if;
 end Main;
