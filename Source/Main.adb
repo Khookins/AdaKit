@@ -1,11 +1,13 @@
 with Ada.Text_IO;
+with GNAT.OS_Lib;
 with Input_Translator;
+with Command_Runner;
 with Fibonacci_Sequence;
 with Check_Is_Prime;
 
 procedure Main is
 
-   subtype Choice is Integer range 1 .. 2;
+   subtype Choice is Integer range 1 .. 3;
    function Translate_Choice is new Input_Translator.Translate_Number (Choice);
 
    Line_Break  : constant Character := Character'Val (10);
@@ -15,7 +17,9 @@ procedure Main is
         & Line_Break
         & "1. Fibonacci Sequence"
         & Line_Break
-        & "2. Prime Checker");
+        & "2. Prime Checker"
+        & Line_Break
+        & "3. Demo Command (Will check your git version)");
 
    procedure Fib_Stuff is
       function Translate_Natural is new
@@ -40,10 +44,18 @@ procedure Main is
       end if;
    end Prime_Stuff;
 
+   procedure Command_Stuff is
+      Arguments : GNAT.OS_Lib.Argument_List := (1 => new String'("--version"));
+   begin
+      Ada.Text_IO.Put_Line (Command_Runner.Run ("git", Arguments));
+   end Command_Stuff;
+
 begin
    if User_Choice = 1 then
       Fib_Stuff;
-   else
+   elsif User_Choice = 2 then
       Prime_Stuff;
+   else
+      Command_Stuff;
    end if;
 end Main;
