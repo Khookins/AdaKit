@@ -1,7 +1,7 @@
 with Ada.Text_IO;
-with Prime_Checker;
 with Input_Translator;
 with Fibonacci_Sequence;
+with Check_Is_Prime;
 
 procedure Main is
 
@@ -31,7 +31,7 @@ procedure Main is
         Input_Translator.Translate_Number (Positive);
       Value  : constant Positive :=
         Translate_Positive ("Put in a number bigger than 1:");
-      Result : constant Boolean := Prime_Checker.Is_Prime (Value);
+      Result : constant Boolean := Check_Is_Prime (Value);
    begin
       if Result then
          Ada.Text_IO.Put_Line ("That is a Prime Number!");
