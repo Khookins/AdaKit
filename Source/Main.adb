@@ -18,7 +18,7 @@ procedure Main is
         & Line_Break
         & "2. Prime Checker"
         & Line_Break
-        & "3. Demo Web Command (will print out the entire google.com page)");
+        & "3. Jolly Web Command (will print out some cool info on jolly from nullscape)");
 
    procedure Fib_Stuff is
       function Translate_Natural is new
@@ -44,7 +44,8 @@ procedure Main is
    end Prime_Stuff;
 
    procedure Webpage_Stuff is
-      URL : constant String := "https://www.bom.gov.au/";
+      URL : constant String :=
+        "https://nullscape.wiki/w/index.php?title=Jolly&action=raw";
    begin
       Ada.Text_IO.Put_Line (Web_Client.Get_Page (URL));
    end Webpage_Stuff;
